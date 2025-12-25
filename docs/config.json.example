@@ -1,0 +1,14 @@
+{
+  "aiSystem": "openwebui",
+  "systemPrompt": "You are a helpful assistant.",
+  "backends": {
+    "openwebui": {
+      "baseUrl": "http://localhost:3000",
+      "model": "qwen2.5:14b"
+    },
+    "ollama": {
+      "endpoint": "http://localhost:11434",
+      "model": "qwen2.5:14b"
+    }
+  }
+}
